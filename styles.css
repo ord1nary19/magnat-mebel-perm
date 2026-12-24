@@ -18,7 +18,7 @@
   --shadow-md: 0 24px 56px rgba(30, 25, 21, 0.12);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Onest', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 *, *::before, *::after {
@@ -58,8 +58,8 @@ h1, h2, h3 {
   font-family: var(--font-serif);
   color: var(--ink);
   margin: 0;
-  line-height: 1.1;
-  letter-spacing: -0.015em;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
 }
 
 .container {
@@ -333,13 +333,12 @@ h1, h2, h3 {
 }
 
 .hero__title {
-  font-size: clamp(38px, 4.9vw, 62px);
-  font-weight: 700;
+  font-size: clamp(32px, 4.1vw, 50px);
+  font-weight: 800;
   margin-bottom: 18px;
 }
 
-.hero__title em {
-  font-style: italic;
+.hero__title span {
   color: var(--bronze);
 }
 
@@ -529,8 +528,8 @@ h1, h2, h3 {
 
 .section-head h2,
 .section-bar h2 {
-  font-size: clamp(32px, 3.8vw, 46px);
-  font-weight: 700;
+  font-size: clamp(26px, 3.2vw, 38px);
+  font-weight: 800;
   margin-bottom: 10px;
 }
 
@@ -631,8 +630,9 @@ h1, h2, h3 {
 
 .item-card h3 {
   font-family: var(--font-serif);
-  font-size: 25px;
-  line-height: 1.15;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.24;
 }
 
 .item-card p {
@@ -1174,7 +1174,8 @@ h1, h2, h3 {
 }
 
 .salon-card h3 {
-  font-size: 32px;
+  font-size: 25px;
+  font-weight: 800;
   margin-bottom: 6px;
 }
 
