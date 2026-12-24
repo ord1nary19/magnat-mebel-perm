@@ -806,9 +806,11 @@ h1, h2, h3 {
 }
 
 .inspector-price {
-  font-family: var(--font-head);
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
   font-size: 28px;
-  font-weight: 800;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   color: var(--brass);
   margin-bottom: 12px;
 }
@@ -978,9 +980,11 @@ h1, h2, h3 {
 }
 
 .item-price {
-  font-family: var(--font-head);
-  font-size: 19px;
-  font-weight: 800;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   color: var(--ink);
 }
 
@@ -1060,8 +1064,11 @@ h1, h2, h3 {
 }
 
 .bento-perk__foot strong {
-  font-family: var(--font-head);
-  font-size: 26px;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   color: var(--brass);
 }
 
@@ -1327,8 +1334,11 @@ h1, h2, h3 {
 }
 
 .inst-result strong {
-  font-family: var(--font-head);
-  font-size: 25px;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   color: var(--brass);
 }
 
