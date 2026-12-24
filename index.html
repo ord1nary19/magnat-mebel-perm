@@ -3,54 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>МАГНАТ · Мебельный салон в Перми — Диваны, кровати, шкафы-купе от эконом до премиум</title>
-  <meta name="description" content="Мебельный салон «Магнат» в Перми: 500+ моделей диванов, кроватей, матрасов и шкафов-купе в наличии и под заказ. 2 салона в Перми, рассрочка, скидка именинникам 3%." />
+  <title>МАГНАТ · Мебельный салон в Перми — Интерактивный шоурум, каталог и рассрочка</title>
+  <meta name="description" content="Мебельный салон «Магнат» в Перми: 500+ моделей диванов, кроватей, матрасов и шкафов-купе. 2 салона в Перми, интерактивный подбор ткани, рассрочка и скидка именинникам 3%." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Onest:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E1915'/%3E%3Cpath d='M16 46V18H23L32 33L41 18H48V46H42V28L33.5 41H30.5L22 28V46H16Z' fill='%23D6B083'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Onest:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312100E'/%3E%3Cpath d='M16 46V18H23L32 33L41 18H48V46H42V28L33.5 41H30.5L22 28V46H16Z' fill='%23C99A63'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
-  <!-- TOP UTILITY BAR -->
-  <div class="topbar">
-    <div class="container topbar__inner">
-      <div class="topbar__info">
-        <span>2 салона в Перми: ТК «Парковый» и ТЦ «Парк Авеню»</span>
-        <span class="topbar__sep" aria-hidden="true">·</span>
-        <span>500+ моделей в наличии · Рассрочка</span>
-      </div>
-      <div class="topbar__contacts">
-        <a href="tel:+79519321178" class="js-phone-main">+7 (951) 932-11-78</a>
-        <span class="topbar__sep" aria-hidden="true">·</span>
-        <a href="tel:+79822438163" class="js-phone-alt">+7 (982) 243-81-63</a>
-      </div>
-    </div>
+  <!-- TOP PROGRESS BAR -->
+  <div class="scroll-track" aria-hidden="true">
+    <div class="scroll-track__fill" id="scrollProgress"></div>
   </div>
 
-  <!-- HEADER -->
-  <header class="header">
+  <!-- FLOATING GLASS HEADER -->
+  <header class="header" id="siteHeader">
     <div class="container header__inner">
       <a href="#top" class="brand" aria-label="Мебельный салон Магнат на главную">
-        <span class="brand__monogram" aria-hidden="true">М</span>
+        <span class="brand__mark" aria-hidden="true">М</span>
         <span class="brand__text">
           <strong>МАГНАТ</strong>
-          <small>мебельный салон · Пермь</small>
+          <small class="mono">ПЕРМЬ · С 2016 ГОДА</small>
         </span>
       </a>
 
       <nav class="nav" aria-label="Навигация">
-        <a href="#catalog">Каталог и цены</a>
-        <a href="#promo">Акции</a>
-        <a href="#studio">Подбор и рассрочка</a>
-        <a href="#salons">2 салона в Перми</a>
+        <a href="#showroom">Шоурум</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#studio">Ткани и рассрочка</a>
+        <a href="#salons">2 салона</a>
         <a href="#reviews">Отзывы</a>
       </nav>
 
       <div class="header__actions">
-        <a href="https://vk.com/mebelmagnatperm" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">Группа ВК</a>
-        <a href="#inquiry" class="btn btn--dark btn--sm">Уточнить наличие</a>
-        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <a href="tel:+79519321178" class="header-phone mono js-phone-main">+7 (951) 932-11-78</a>
+        <a href="#inquiry" class="btn btn--brass btn--sm">Уточнить наличие</a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Меню" aria-expanded="false">
           <span></span><span></span>
         </button>
       </div>
@@ -58,291 +47,276 @@
 
     <div class="mobile-menu" id="mobileMenu" hidden>
       <div class="container mobile-menu__inner">
-        <a href="#catalog">Каталог и ориентиры цен</a>
-        <a href="#promo">Горящая акция и скидки</a>
+        <a href="#showroom">Интерактивный шоурум</a>
+        <a href="#catalog">Каталог и цены</a>
         <a href="#studio">Подбор ткани и рассрочка</a>
-        <a href="#salons">Адреса 2 салонов в Перми</a>
+        <a href="#salons">2 салона в Перми (статус работы)</a>
         <a href="#reviews">Отзывы покупателей</a>
-        <a href="#inquiry">Задать вопрос консультанту</a>
-        <div class="mobile-menu__actions">
-          <a href="tel:+79519321178" class="btn btn--dark btn--full js-phone-main">Позвонить +7 (951) 932-11-78</a>
-          <a href="https://vk.com/im?sel=-115696266" class="btn btn--outline btn--full" target="_blank" rel="noopener noreferrer">Написать в сообщения ВК</a>
+        <a href="#inquiry">Написать в салон</a>
+        <div class="mobile-menu__btns">
+          <a href="tel:+79519321178" class="btn btn--brass btn--full js-phone-main">Позвонить +7 (951) 932-11-78</a>
+          <a href="https://vk.com/im?sel=-115696266" class="btn btn--ghost-light btn--full" target="_blank" rel="noopener noreferrer">Написать в ВК</a>
         </div>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- HERO: EDITORIAL WARM SHOWROOM -->
-    <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__copy reveal">
-          <div class="hero-pill">
-            <span class="hero-pill__dot" aria-hidden="true"></span>
-            <span>Работаем в Перми с 2016 года · От эконом до премиум класса</span>
+    <!-- CINEMATIC FULL-BLEED INTERACTIVE HERO STAGE -->
+    <section class="hero" id="heroStage">
+      <div class="hero__slides" aria-hidden="true">
+        <div class="hero-slide is-active" data-slide="0" style="background-image: url('hero-sofa.jpg');"></div>
+        <div class="hero-slide" data-slide="1" style="background-image: url('bedroom-bed.jpg');"></div>
+        <div class="hero-slide" data-slide="2" style="background-image: url('wardrobe-living.jpg');"></div>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__top-row reveal">
+          <div class="hero-live-chip">
+            <span class="live-pulse" aria-hidden="true"></span>
+            <span class="mono" id="permLiveStatus">ПЕРМЬ · 2 САЛОНА ОТКРЫТЫ ЕЖЕДНЕВНО</span>
           </div>
-
-          <h1 class="hero__title">
-            Безупречный стиль и <span>идеальный комфорт</span> для вашего дома
-          </h1>
-
-          <p class="hero__lead">
-            Прямые и угловые диваны, кровати с подъёмным механизмом, ортопедические матрасы, шкафы-купе и корпусная мебель. Подбираем ткань, размер и комплектацию под ваш интерьер — без долгих ожиданий и переплат.
-          </p>
-
-          <div class="hero__cta">
-            <a href="#catalog" class="btn btn--dark btn--lg">Смотреть каталог и цены</a>
-            <a href="#studio" class="btn btn--outline btn--lg">Подобрать ткань и рассрочку</a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="hero-metric">
-              <strong>500+</strong>
-              <span>моделей в наличии и под заказ</span>
-            </div>
-            <div class="hero-metric">
-              <strong>2 салона</strong>
-              <span>в Перми — можно пощупать ткани</span>
-            </div>
-            <div class="hero-metric">
-              <strong>−3%</strong>
-              <span>скидка именинникам и рассрочка</span>
-            </div>
-          </div>
+          <div class="hero-coords mono">500+ МОДЕЛЕЙ В НАЛИЧИИ · РАССРОЧКА · −3% ИМЕНИННИКАМ</div>
         </div>
 
-        <div class="hero__visual reveal">
-          <div class="hero-photo-frame">
-            <img src="hero-sofa.jpg" alt="Современный диван в светлой гостиной мебельного салона Магнат Пермь" class="hero-photo" />
-            <div class="hero-promo-card">
-              <span class="hero-promo-card__tag">АКЦИЯ МЕСЯЦА</span>
-              <strong id="heroPromoTitle">Кровать 160×200 + матрас</strong>
-              <p id="heroPromoSub">«Жардин Соул» с подъёмным механизмом + матрас «Классик Гранд»</p>
-              <div class="hero-promo-card__row">
-                <span class="hero-promo-card__price" id="heroPromoPrice">34 990 ₽</span>
-                <button type="button" class="hero-promo-card__link js-ask-item" data-item="Акция: Кровать Жардин Соул 160×200 + матрас Классик Гранд (34 990 ₽)">Уточнить →</button>
+        <div class="hero__bottom-grid">
+          <div class="hero__copy">
+            <span class="hero__scene-tag mono" id="heroSceneTag">01 / ГОСТИНАЯ · ЭКОНОМ — ПРЕМИУМ</span>
+            <h1 class="hero__title" id="heroTitle">
+              Мебель, которая делает <span>ваш дом</span> местом силы
+            </h1>
+            <p class="hero__lead" id="heroLead">
+              Диваны, кровати с подъёмным механизмом, ортопедические матрасы и шкафы-купе в Перми. Подбираем ткань, размер и комплектацию вживую в двух салонах — без наценок федеральных сетей.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#catalog" class="btn btn--brass btn--lg">Смотреть каталог и цены</a>
+              <a href="#showroom" class="btn btn--glass btn--lg">Погулять по шоуруму ↓</a>
+            </div>
+          </div>
+
+          <!-- SCENE SWITCHER GLASS DOCK -->
+          <div class="scene-dock" role="tablist" aria-label="Сцены шоурума">
+            <button type="button" class="scene-card is-active" data-pick-slide="0">
+              <div class="scene-card__top mono">
+                <span>01 · ГОСТИНАЯ</span>
+                <strong>от 19 200 ₽</strong>
               </div>
-            </div>
+              <p>Прямые и угловые диваны в 100+ тканях</p>
+              <span class="scene-progress"><i></i></span>
+            </button>
+
+            <button type="button" class="scene-card" data-pick-slide="1">
+              <div class="scene-card__top mono">
+                <span>02 · АКЦИЯ СПАЛЬНИ</span>
+                <strong id="heroPromoPrice">34 990 ₽</strong>
+              </div>
+              <p id="heroPromoTitle">Кровать «Жардин Соул» 160×200 + матрас</p>
+              <span class="scene-progress"><i></i></span>
+            </button>
+
+            <button type="button" class="scene-card" data-pick-slide="2">
+              <div class="scene-card__top mono">
+                <span>03 · ХРАНЕНИЕ</span>
+                <strong>от 8 316 ₽</strong>
+              </div>
+              <p>Шкафы-купе Прайм/Экспресс и модули</p>
+              <span class="scene-progress"><i></i></span>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TRUST RIBBON -->
-    <section class="trust-strip">
-      <div class="container trust-strip__grid">
-        <div class="trust-cell">
-          <span class="trust-cell__num">01</span>
-          <div>
-            <strong>От эконом до премиум</strong>
-            <p>Честные цены от 8 316 ₽ за модули и от 19 200 ₽ за диваны</p>
-          </div>
+    <!-- KINETIC MARQUEE RIBBON -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group mono">
+          <span>500+ МОДЕЛЕЙ В НАЛИЧИИ</span><i>✦</i>
+          <span>2 САЛОНА В ПЕРМИ</span><i>✦</i>
+          <span>АКЦИЯ: КРОВАТЬ + МАТРАС 34 990 ₽</span><i>✦</i>
+          <span>СКИДКА ИМЕНИННИКАМ −3%</span><i>✦</i>
+          <span>РАССРОЧКА БЕЗ ПЕРЕПЛАТ</span><i>✦</i>
+          <span>ПОДАРОЧНЫЕ СЕРТИФИКАТЫ</span><i>✦</i>
         </div>
-        <div class="trust-cell">
-          <span class="trust-cell__num">02</span>
-          <div>
-            <strong>Подбор ткани и размера</strong>
-            <p>Сотни образцов шенилла, велюра и рогожки в обоих салонах</p>
-          </div>
-        </div>
-        <div class="trust-cell">
-          <span class="trust-cell__num">03</span>
-          <div>
-            <strong>Короткие сроки поставки</strong>
-            <p>Большой складской запас и быстрое изготовление под заказ</p>
-          </div>
-        </div>
-        <div class="trust-cell">
-          <span class="trust-cell__num">04</span>
-          <div>
-            <strong>Рассрочка и гарантия</strong>
-            <p>Удобное оформление рассрочки и фирменная гарантия качества</p>
-          </div>
+        <div class="marquee__group mono">
+          <span>500+ МОДЕЛЕЙ В НАЛИЧИИ</span><i>✦</i>
+          <span>2 САЛОНА В ПЕРМИ</span><i>✦</i>
+          <span>АКЦИЯ: КРОВАТЬ + МАТРАС 34 990 ₽</span><i>✦</i>
+          <span>СКИДКА ИМЕНИННИКАМ −3%</span><i>✦</i>
+          <span>РАССРОЧКА БЕЗ ПЕРЕПЛАТ</span><i>✦</i>
+          <span>ПОДАРОЧНЫЕ СЕРТИФИКАТЫ</span><i>✦</i>
         </div>
       </div>
-    </section>
+    </div>
 
-    <!-- 01 · CATALOG BY CATEGORIES -->
-    <section class="section" id="catalog">
+    <!-- 01 · UNIQUE INTERACTIVE HOTSPOT SHOWROOM -->
+    <section class="section section--dark" id="showroom">
       <div class="container">
         <div class="section-bar reveal">
           <div>
-            <span class="kicker">КАТАЛОГ САЛОНА «МАГНАТ»</span>
-            <h2>Популярные модели и ориентиры цен</h2>
-            <p>Вы можете выбрать готовую модель из наличия или заказать в нужной вам ткани, расцветке и габаритах. Нажмите на любую позицию, чтобы быстро уточнить наличие в салоне.</p>
+            <span class="kicker mono">01 · ИНТЕРАКТИВНЫЙ ШОУРУМ</span>
+            <h2>Нажмите на пульсирующую точку на фото</h2>
+            <p>Переключайте комнаты и кликайте прямо по мебели — увидите модель, особенности и ориентир цены в салонах «Магнат».</p>
           </div>
 
-          <div class="cat-tabs" id="catTabs" role="tablist" aria-label="Категории мебели">
-            <button type="button" role="tab" aria-selected="true" class="cat-tab is-active" data-cat="all">Все модели</button>
-            <button type="button" role="tab" aria-selected="false" class="cat-tab" data-cat="sofas">Диваны и тахты</button>
-            <button type="button" role="tab" aria-selected="false" class="cat-tab" data-cat="beds">Кровати и матрасы</button>
-            <button type="button" role="tab" aria-selected="false" class="cat-tab" data-cat="storage">Шкафы и корпусная</button>
-            <button type="button" role="tab" aria-selected="false" class="cat-tab" data-cat="chairs">Стулья и подарки</button>
+          <div class="room-tabs" id="roomTabs" role="tablist" aria-label="Выбор комнаты">
+            <button type="button" class="room-tab is-active" data-room="living">Гостиная</button>
+            <button type="button" class="room-tab" data-room="bedroom">Спальня (Акция)</button>
+            <button type="button" class="room-tab" data-room="hall">Шкафы-купе</button>
+          </div>
+        </div>
+
+        <div class="hotspot-layout reveal">
+          <div class="hotspot-stage" id="hotspotStage">
+            <img src="hero-sofa.jpg" alt="Интерактивный интерьер шоурума Магнат" id="hotspotImage" />
+            <div class="hotspot-layer" id="hotspotLayer"></div>
+          </div>
+
+          <aside class="hotspot-inspector" id="hotspotInspector">
+            <span class="inspector-badge mono" id="insBadge">ВЫБРАНО НА ФОТО</span>
+            <h3 id="insTitle">Диван «Полярис»</h3>
+            <div class="inspector-price" id="insPrice">от 38 360 ₽</div>
+            <p id="insDesc">Глубокая мягкая посадка, усиленный каркас и сотни оттенков антивандального велюра или шенилла на выбор в салоне.</p>
+            <ul class="inspector-specs" id="insSpecs"></ul>
+            <div class="inspector-actions">
+              <button type="button" class="btn btn--brass btn--full" id="insAskBtn">Уточнить наличие в салоне →</button>
+              <a href="#catalog" class="btn btn--ghost-light btn--full">Смотреть все 10 моделей</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · INTERACTIVE CATALOG WITH PER-CARD COLOR DOTS & STAGGER REVEAL -->
+    <section class="section section--light" id="catalog">
+      <div class="container">
+        <div class="section-bar reveal">
+          <div>
+            <span class="kicker kicker--bronze mono">02 · КАТАЛОГ И РЕАЛЬНЫЕ ЦЕНЫ</span>
+            <h2>От практичного эконома до статусного премиума</h2>
+            <p>На каждой карточке можно сразу выбрать желаемый оттенок и в один клик уточнить наличие или сроки изготовления в Перми.</p>
+          </div>
+
+          <div class="cat-pills" id="catTabs" role="tablist" aria-label="Категории мебели">
+            <button type="button" role="tab" aria-selected="true" class="cat-pill is-active" data-cat="all">Все (10)</button>
+            <button type="button" role="tab" aria-selected="false" class="cat-pill" data-cat="sofas">Диваны и тахты</button>
+            <button type="button" role="tab" aria-selected="false" class="cat-pill" data-cat="beds">Кровати + матрас</button>
+            <button type="button" role="tab" aria-selected="false" class="cat-pill" data-cat="storage">Шкафы и корпусная</button>
+            <button type="button" role="tab" aria-selected="false" class="cat-pill" data-cat="chairs">Стулья и подарки</button>
           </div>
         </div>
 
         <div class="catalog-grid" id="catalogGrid"></div>
 
-        <div class="catalog-more reveal">
-          <div>
-            <strong>В каталоге ВКонтакте — более 140 позиций с живыми фото из салона</strong>
-            <p>А в обоих торговых залах Перми доступно свыше 500 наименований и образцы всех тканей.</p>
-          </div>
-          <a href="https://vk.com/market-115696266" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Открыть весь каталог ВК ↗</a>
+        <!-- PROMO BENTO STRIP -->
+        <div class="bento-perks reveal">
+          <article class="bento-perk bento-perk--emerald">
+            <span class="mono">ХИТ-АКЦИЯ СПАЛЬНИ</span>
+            <h3>Кровать «Жардин Соул» 160×200 + матрас «Классик Гранд»</h3>
+            <p>Подъёмный механизм, бельевой короб и ортопедический матрас в одном комплекте.</p>
+            <div class="bento-perk__foot">
+              <strong id="promoBlockPrice">34 990 ₽</strong>
+              <button type="button" class="btn btn--brass btn--sm js-ask-item" data-item="Акция: Кровать Жардин Соул 160×200 + матрас Классик Гранд за 34 990 ₽">Забронировать</button>
+            </div>
+          </article>
+
+          <article class="bento-perk">
+            <span class="mono">ПОДАРОК К ДНЮ РОЖДЕНИЯ</span>
+            <h3>Скидка именинникам −3%</h3>
+            <p>Действует на покупку мебели при предъявлении паспорта в любом из двух салонов Перми.</p>
+            <button type="button" class="perk-link js-ask-item" data-item="Хочу уточнить условия скидки именинникам −3%">Уточнить детали →</button>
+          </article>
+
+          <article class="bento-perk">
+            <span class="mono">ЛЮБОЙ НОМИНАЛ</span>
+            <h3>Подарочные сертификаты</h3>
+            <p>Оформим красивый сертификат «Магнат» на любую сумму — идеальный подарок на новоселье или свадьбу.</p>
+            <button type="button" class="perk-link js-ask-item" data-item="Хочу оформить подарочный сертификат салона Магнат">Заказать сертификат →</button>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 02 · SPECIAL PROMO & CERTIFICATES -->
-    <section class="section section--stone" id="promo">
-      <div class="container">
-        <div class="promo-grid reveal">
-          <div class="promo-feature">
-            <div class="promo-feature__media">
-              <img src="bedroom-bed.jpg" alt="Кровать с подъёмным механизмом и ортопедическим матрасом" />
-              <span class="promo-badge">ХИТ ПРОДАЖ</span>
-            </div>
-            <div class="promo-feature__body">
-              <span class="kicker">СПЕЦПРЕДЛОЖЕНИЕ ДЛЯ СПАЛЬНИ</span>
-              <h2 id="promoBlockTitle">Кровать «Жардин Соул» 160×200 + матрас «Классик Гранд»</h2>
-              <p>Готовое решение для комфортного сна: современная мягкая кровать с вместительным бельевым ящиком и подъёмным механизмом в комплекте с ортопедическим матрасом 160×200 см.</p>
-              <div class="promo-price-row">
-                <div>
-                  <small>Комплект по акции</small>
-                  <strong id="promoBlockPrice">34 990 ₽</strong>
-                </div>
-                <button type="button" class="btn btn--dark js-ask-item" data-item="Спецпредложение: Кровать Жардин Соул 160×200 + матрас Классик Гранд за 34 990 ₽">Забронировать комплект</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="promo-side">
-            <article class="perk-card">
-              <span class="perk-card__tag">СКИДКА −3%</span>
-              <h3>Скидка именинникам</h3>
-              <p>Дарим дополнительную скидку 3% на покупку мебели ко дню рождения — просто покажите паспорт консультанту в салоне.</p>
-              <button type="button" class="text-link js-ask-item" data-item="Хочу уточнить условия скидки именинникам −3%">Узнать условия →</button>
-            </article>
-
-            <article class="perk-card perk-card--dark">
-              <span class="perk-card__tag">ПОДАРОК БЛИЗКИМ</span>
-              <h3>Подарочные сертификаты</h3>
-              <p>Оформим фирменный подарочный сертификат «Магнат» на любой номинал и в любом количестве — удобно на новоселье, свадьбу или юбилей.</p>
-              <button type="button" class="text-link text-link--light js-ask-item" data-item="Интересует подарочный сертификат салона Магнат">Оформить сертификат →</button>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 · INTERACTIVE FABRIC SWATCHES + INSTALLMENT CALCULATOR -->
-    <section class="section" id="studio">
+    <!-- 03 · 3D TILT FABRIC STUDIO + ANIMATED ODOMETER INSTALLMENT CALCULATOR -->
+    <section class="section section--dark" id="studio">
       <div class="container">
         <div class="section-head reveal">
-          <span class="kicker">ИНДИВИДУАЛЬНЫЙ ПОДБОР</span>
-          <h2>Примерьте оттенок обивки и рассчитайте комфортную рассрочку</h2>
-          <p>Выберите категорию мебели, подберите оттенок ткани или фасада и сразу прикиньте ежемесячный платёж без переплаты.</p>
+          <span class="kicker mono">03 · ИНДИВИДУАЛЬНЫЙ ПОДБОР И РАССРОЧКА</span>
+          <h2>Покрутите образец ткани и рассчитайте платёж в месяц</h2>
+          <p>Не нужно переплачивать сразу — подберите оттенок обивки или декора корпуса и посмотрите комфортный платёж по рассрочке.</p>
         </div>
 
         <div class="studio-grid reveal">
-          <!-- FABRIC & STYLE MATCHER -->
-          <div class="studio-card">
-            <div class="studio-card__head">
-              <h3>1. Подбор ткани и оттенка</h3>
-              <span class="studio-pill" id="swatchActiveName">Тёплый кашемир · Велюр</span>
-            </div>
-
-            <div class="swatch-preview" id="swatchPreview">
-              <div class="swatch-preview__texture" id="swatchTexture"></div>
-              <div class="swatch-preview__info">
+          <!-- 3D TILT SWATCH CARD -->
+          <div class="fabric-studio">
+            <div class="fabric-card-3d" id="fabricCard3d">
+              <div class="fabric-card-3d__weave" id="fabricWeave"></div>
+              <div class="fabric-card-3d__glare" id="fabricGlare"></div>
+              <div class="fabric-card-3d__top mono">
+                <span id="swatchCode">COLLECTION · VELOUR 01</span>
+                <span>АНТИКОГОТЬ</span>
+              </div>
+              <div class="fabric-card-3d__bottom">
                 <strong id="swatchTitle">Антивандальный велюр «Кашемир»</strong>
                 <p id="swatchDesc">Мягкий на ощупь, легко чистится влажной салфеткой, подходит для семей с детьми и питомцами.</p>
               </div>
             </div>
 
-            <div class="swatch-list" id="swatchList" role="radiogroup" aria-label="Оттенки обивки и фасадов">
-              <button type="button" class="swatch-btn is-active" data-sw="cashmere">
-                <i style="background:#D8CCB8"></i>
-                <span>Кашемир</span>
-              </button>
-              <button type="button" class="swatch-btn" data-sw="latte">
-                <i style="background:#B89B7D"></i>
-                <span>Латте</span>
-              </button>
-              <button type="button" class="swatch-btn" data-sw="graphite">
-                <i style="background:#3F444B"></i>
-                <span>Графит</span>
-              </button>
-              <button type="button" class="swatch-btn" data-sw="sage">
-                <i style="background:#6B7F71"></i>
-                <span>Шалфей</span>
-              </button>
-              <button type="button" class="swatch-btn" data-sw="terracotta">
-                <i style="background:#A66A4B"></i>
-                <span>Терракота</span>
-              </button>
-              <button type="button" class="swatch-btn" data-sw="oak">
-                <i style="background:#C2A378"></i>
-                <span>Дуб Крафт</span>
-              </button>
-            </div>
-
-            <div class="studio-wardrobe-note">
-              <img src="wardrobe-living.jpg" alt="Шкаф-купе и корпусная мебель Магнат" />
-              <div>
-                <strong>Корпусная мебель и шкафы-купе под ваши размеры</strong>
-                <p>Системы Прайм, Экспресс и Эста, модульные стенки, прихожие, детские и кухонные уголки.</p>
-              </div>
+            <div class="swatch-grid" id="swatchList" role="radiogroup" aria-label="Палитра оттенков">
+              <button type="button" class="sw-chip is-active" data-sw="cashmere"><i style="background:#D8CCB8"></i>Кашемир</button>
+              <button type="button" class="sw-chip" data-sw="latte"><i style="background:#B59574"></i>Латте</button>
+              <button type="button" class="sw-chip" data-sw="graphite"><i style="background:#3A4048"></i>Графит</button>
+              <button type="button" class="sw-chip" data-sw="emerald"><i style="background:#2A5444"></i>Изумруд</button>
+              <button type="button" class="sw-chip" data-sw="terracotta"><i style="background:#A56143"></i>Терракота</button>
+              <button type="button" class="sw-chip" data-sw="oak"><i style="background:#C1A074"></i>Дуб Крафт</button>
             </div>
           </div>
 
-          <!-- INSTALLMENT & BIRTHDAY DISCOUNT CALCULATOR -->
-          <div class="studio-card studio-card--calc">
-            <div class="studio-card__head">
-              <h3>2. Расчёт рассрочки и скидки</h3>
-              <span class="studio-pill studio-pill--bronze">Без скрытых доплат</span>
+          <!-- ANIMATED INSTALLMENT BOARD -->
+          <div class="installment-panel">
+            <div class="inst-head">
+              <span class="mono">КАЛЬКУЛЯТОР РАССРОЧКИ</span>
+              <span class="inst-pill mono">0% ПЕРЕПЛАТ</span>
             </div>
 
-            <div class="calc-field">
-              <div class="calc-field__top">
-                <label for="installmentAmount">Ориентировочная стоимость мебели</label>
-                <strong id="amountDisplay">37 000 ₽</strong>
-              </div>
-              <input type="range" id="installmentAmount" min="10000" max="100000" step="1000" value="37000" />
-              <div class="calc-presets" id="amountPresets">
-                <button type="button" data-amt="19200">19 200 ₽ · Диван</button>
-                <button type="button" data-amt="34990">34 990 ₽ · Кровать</button>
-                <button type="button" data-amt="37000" class="is-active">37 000 ₽ · Шкаф</button>
-                <button type="button" data-amt="68000">68 000 ₽ · Премиум</button>
-              </div>
+            <div class="inst-amount-row">
+              <label for="installmentAmount">Стоимость выбранной мебели</label>
+              <strong id="amountDisplay">37 000 ₽</strong>
+            </div>
+            <input type="range" id="installmentAmount" min="10000" max="100000" step="1000" value="37000" />
+
+            <div class="inst-presets" id="amountPresets">
+              <button type="button" data-amt="19200">19 200 ₽ · Диван</button>
+              <button type="button" data-amt="34990">34 990 ₽ · Акция</button>
+              <button type="button" data-amt="37000" class="is-active">37 000 ₽ · Шкаф</button>
+              <button type="button" data-amt="68000">68 000 ₽ · Премиум</button>
             </div>
 
-            <div class="calc-field">
-              <span class="calc-field__label">Срок рассрочки</span>
-              <div class="term-tabs" id="termTabs">
-                <button type="button" class="term-btn" data-months="3">3 месяца</button>
-                <button type="button" class="term-btn is-active" data-months="6">6 месяцев</button>
-                <button type="button" class="term-btn" data-months="10">10 месяцев</button>
-              </div>
+            <div class="inst-terms" id="termTabs">
+              <button type="button" class="inst-term" data-months="3">3 мес</button>
+              <button type="button" class="inst-term is-active" data-months="6">6 мес</button>
+              <button type="button" class="inst-term" data-months="10">10 мес</button>
             </div>
 
-            <label class="bday-toggle">
+            <label class="bday-check">
               <input type="checkbox" id="birthdayCheck" />
               <span>Применить скидку именинникам <strong>−3%</strong></span>
             </label>
 
-            <div class="calc-result">
+            <div class="inst-result">
               <div>
-                <span>Ежемесячный платёж</span>
+                <span class="mono">ЕЖЕМЕСЯЧНЫЙ ПЛАТЁЖ</span>
                 <strong id="monthlyResult">6 167 ₽ / мес</strong>
               </div>
-              <div class="calc-result__right">
-                <span>Итоговая сумма</span>
+              <div class="inst-result__total">
+                <span class="mono">ИТОГО</span>
                 <b id="totalAfterDiscount">37 000 ₽</b>
               </div>
             </div>
 
-            <button type="button" class="btn btn--dark btn--full btn--lg" id="sendCalcToInquiry">
+            <button type="button" class="btn btn--brass btn--lg btn--full" id="sendCalcToInquiry">
               Узнать условия рассрочки в ВК →
             </button>
           </div>
@@ -350,131 +324,121 @@
       </div>
     </section>
 
-    <!-- 04 · 2 SHOWROOMS IN PERM -->
-    <section class="section section--stone" id="salons">
+    <!-- 04 · 2 SHOWROOMS IN PERM WITH REAL-TIME PERM TIME STATUS -->
+    <section class="section section--light" id="salons">
       <div class="container">
         <div class="section-head reveal">
-          <span class="kicker">2 МЕБЕЛЬНЫХ САЛОНА В ПЕРМИ</span>
-          <h2>Приходите посмотреть мебель и пощупать ткани вживую</h2>
-          <p>Оба салона работают ежедневно без выходных — консультанты помогут подобрать модель под размеры вашей комнаты.</p>
+          <span class="kicker kicker--bronze mono">04 · 2 САЛОНА В ПЕРМИ</span>
+          <h2>Приходите посидеть на диванах и сравнить ткани вживую</h2>
+          <p>Показываем актуальный статус работы по пермскому времени — оба салона открыты каждый день без выходных.</p>
         </div>
 
         <div class="salons-grid reveal">
           <article class="salon-card">
             <div class="salon-card__head">
-              <span class="salon-num">САЛОН № 1</span>
-              <span class="salon-hours">Ежедневно · 10:00 – 19:30</span>
+              <span class="salon-tag mono">САЛОН 01 · ТК «ПАРКОВЫЙ»</span>
+              <span class="salon-status mono" id="statusSalon1">● 10:00 – 19:30</span>
             </div>
-            <h3>ТК «Парковый»</h3>
-            <p class="salon-addr">г. Пермь, ул. Трамвайная, 33, павильон №8</p>
-            <ul class="salon-meta">
-              <li>Выставочные образцы диванов, тахт и шкафов-купе</li>
-              <li>Большой выбор каталогов тканей и фурнитуры</li>
-              <li>Удобная парковка у торгового комплекса</li>
-            </ul>
+            <h3>ул. Трамвайная, 33, павильон №8</h3>
+            <p>Выставочный зал с диванами, тахтами, шкафами-купе и полной коллекцией образцов тканей и ЛДСП. Удобная парковка у входа.</p>
             <div class="salon-actions">
-              <a href="https://2gis.ru/perm/search/%D1%83%D0%BB.%20%D0%A2%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F%2C%2033" class="btn btn--dark btn--sm" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС ↗</a>
-              <a href="https://yandex.ru/maps/?text=%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%2C%20%D1%83%D0%BB.%20%D0%A2%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F%2C%2033" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
+              <a href="https://2gis.ru/perm/search/%D1%83%D0%BB.%20%D0%A2%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F%2C%2033" class="btn btn--dark btn--sm" target="_blank" rel="noopener noreferrer">Маршрут в 2ГИС ↗</a>
+              <a href="https://yandex.ru/maps/?text=%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%2C%20%D1%83%D0%BB.%20%D0%A2%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F%2C%2033" class="btn btn--outline-dark btn--sm" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
             </div>
           </article>
 
           <article class="salon-card">
             <div class="salon-card__head">
-              <span class="salon-num">САЛОН № 2</span>
-              <span class="salon-hours">Ежедневно · 10:00 – 21:00</span>
+              <span class="salon-tag mono">САЛОН 02 · ТЦ «ПАРК АВЕНЮ»</span>
+              <span class="salon-status mono" id="statusSalon2">● 10:00 – 21:00</span>
             </div>
-            <h3>ТЦ «Парк Авеню»</h3>
-            <p class="salon-addr">г. Пермь, Парковый проспект, 23, цокольный этаж</p>
-            <ul class="salon-meta">
-              <li>Удобный вечерний график — открыты до 21:00</li>
-              <li>Мягкая мебель, кровати, ортопедические матрасы</li>
-              <li>Оформление рассрочки и подарочных сертификатов</li>
-            </ul>
+            <h3>Парковый проспект, 23, цокольный этаж</h3>
+            <p>Удобный вечерний график до 21:00 — легко заехать после работы. Диваны, кровати, ортопедические матрасы, рассрочка и сертификаты.</p>
             <div class="salon-actions">
-              <a href="https://2gis.ru/perm/search/%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2023" class="btn btn--dark btn--sm" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС ↗</a>
-              <a href="https://yandex.ru/maps/?text=%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%2C%20%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2023" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
+              <a href="https://2gis.ru/perm/search/%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2023" class="btn btn--dark btn--sm" target="_blank" rel="noopener noreferrer">Маршрут в 2ГИС ↗</a>
+              <a href="https://yandex.ru/maps/?text=%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%2C%20%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2023" class="btn btn--outline-dark btn--sm" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
             </div>
           </article>
         </div>
 
-        <div class="direct-contacts-bar reveal">
+        <div class="contacts-bar reveal">
           <div>
-            <span>Телефоны для консультации и уточнения наличия:</span>
-            <div class="direct-phones">
+            <span class="mono">ПРЯМАЯ СВЯЗЬ С КОНСУЛЬТАНТАМИ:</span>
+            <div class="contacts-phones">
               <a href="tel:+79519321178" class="js-phone-main">+7 (951) 932-11-78</a>
               <a href="tel:+79822438163" class="js-phone-alt">+7 (982) 243-81-63</a>
             </div>
           </div>
-          <a href="https://vk.com/mebelmagnatperm" class="btn btn--dark" target="_blank" rel="noopener noreferrer">Сообщество ВК (2 900+ подписчиков)</a>
+          <a href="https://vk.com/mebelmagnatperm" class="btn btn--dark" target="_blank" rel="noopener noreferrer">Группа ВК (2 900+ подписчиков) ↗</a>
         </div>
       </div>
     </section>
 
     <!-- 05 · REVIEWS + QUICK INQUIRY -->
-    <section class="section" id="reviews">
+    <section class="section section--dark" id="reviews">
       <div class="container">
         <div class="section-head reveal">
-          <span class="kicker">ОТЗЫВЫ ПОКУПАТЕЛЕЙ ИЗ ПЕРМИ</span>
-          <h2>Нас рекомендуют друзьям и возвращаются за второй покупкой</h2>
-          <p>Более 20 живых отзывов с фото готовой мебели в нашей группе ВКонтакте.</p>
+          <span class="kicker mono">05 · ОТЗЫВЫ ПОКУПАТЕЛЕЙ</span>
+          <h2>Нас рекомендуют в Перми с 2016 года</h2>
+          <p>Живые отзывы клиентов, которые уже обставили квартиры и дома вместе с салоном «Магнат».</p>
         </div>
 
         <div class="reviews-grid reveal">
           <article class="review-card">
-            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
-            <p>«Заказывали угловой диван в салоне на Трамвайной — помогли подобрать антивандальную ткань под цвет стен, привезли даже раньше обещанного срока. Собрали быстро, качество отличное!»</p>
+            <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+            <p>«Заказывали угловой диван в салоне на Трамвайной — помогли подобрать антивандальную ткань под цвет стен, привезли раньше срока. Собрали быстро, качество отличное!»</p>
             <div class="review-author">
               <strong>Елена К.</strong>
-              <span>Покупатель дивана · Пермь</span>
+              <span>Угловой диван · Пермь</span>
             </div>
           </article>
 
           <article class="review-card">
-            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <div class="review-stars" aria-label="5 из 5">★★★★★</div>
             <p>«Взяли кровать с подъёмным механизмом и матрас по акции в «Парк Авеню». Очень удобно, что работают до 21:00 — успели приехать после работы и всё посмотреть вживую.»</p>
             <div class="review-author">
               <strong>Дмитрий и Анна</strong>
-              <span>Комплект для спальни · Пермь</span>
+              <span>Комплект спальни · Пермь</span>
             </div>
           </article>
 
           <article class="review-card">
-            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <div class="review-stars" aria-label="5 из 5">★★★★★</div>
             <p>«Заказывали шкаф-купе и прихожую, плюс сделали приятную скидку имениннику 3%. Цены реально ниже, чем в крупных сетях, а отношение очень внимательное.»</p>
             <div class="review-author">
               <strong>Наталья С.</strong>
-              <span>Корпусная мебель · Пермь</span>
+              <span>Шкаф-купе и корпусная · Пермь</span>
             </div>
           </article>
         </div>
 
-        <!-- QUICK INQUIRY TO VK -->
+        <!-- INQUIRY BOX -->
         <div class="inquiry-box reveal" id="inquiry">
-          <div class="inquiry-box__copy">
-            <span class="kicker">БЫСТРАЯ КОНСУЛЬТАЦИЯ</span>
-            <h2>Уточнить наличие, размеры или цену в вашей ткани</h2>
-            <p>Напишите, какая мебель интересует — мы сформируем аккуратное сообщение, скопируем его и откроем диалог с нашим салоном ВКонтакте. Отвечаем быстро!</p>
-            <div class="inquiry-box__note">
-              Или просто позвоните напрямую: <a href="tel:+79519321178" class="js-phone-main">+7 (951) 932-11-78</a>
+          <div class="inquiry-copy">
+            <span class="kicker mono">БЫСТРЫЙ ВОПРОС В САЛОН</span>
+            <h2>Уточнить наличие, ткань или точную цену за минуту</h2>
+            <p>Заполните 1–2 поля — сайт соберёт аккуратное сообщение, скопирует его и сразу откроет диалог с нашим салоном ВКонтакте.</p>
+            <div class="inquiry-call">
+              Или позвоните напрямую: <a href="tel:+79519321178" class="js-phone-main">+7 (951) 932-11-78</a>
             </div>
           </div>
 
           <form class="inquiry-form" id="inquiryForm">
-            <div class="form-row">
-              <label for="inqItem">Что вас интересует</label>
-              <input type="text" id="inqItem" placeholder="Например: угловой диван, кровать 160×200 или шкаф-купе" />
+            <div class="f-group">
+              <label for="inqItem">Модель или категория мебели</label>
+              <input type="text" id="inqItem" placeholder="Например: Диван «Манхеттен-2» или кровать 160×200" />
             </div>
-            <div class="form-row">
-              <label for="inqDetail">Пожелания по размеру, ткани или салону (необязательно)</label>
-              <input type="text" id="inqDetail" placeholder="Например: бежевый велюр, салон в ТЦ «Парк Авеню»" />
+            <div class="f-group">
+              <label for="inqDetail">Пожелания по цвету, размеру или салону</label>
+              <input type="text" id="inqDetail" placeholder="Например: оттенок Кашемир, ТЦ «Парк Авеню»" />
             </div>
-            <div class="form-row">
-              <label for="inqPhone">Ваш телефон для обратной связи (если удобно)</label>
+            <div class="f-group">
+              <label for="inqPhone">Ваш телефон (по желанию)</label>
               <input type="tel" id="inqPhone" placeholder="+7 (___) ___-__-__" />
             </div>
-            <div class="inquiry-actions">
-              <button type="submit" class="btn btn--dark btn--lg btn--full">Отправить вопрос в ВКонтакте →</button>
-              <a href="tel:+79519321178" class="btn btn--outline btn--lg js-phone-main">Позвонить</a>
+            <div class="inquiry-btns">
+              <button type="submit" class="btn btn--brass btn--lg btn--full">Отправить вопрос в ВКонтакте →</button>
+              <a href="tel:+79519321178" class="btn btn--ghost-light btn--lg js-phone-main">Позвонить</a>
             </div>
           </form>
         </div>
@@ -482,17 +446,17 @@
     </section>
   </main>
 
-  <!-- FOOTER WITH MOBILE ADMIN ACCESS -->
+  <!-- FOOTER WITH MOBILE PIN ADMIN -->
   <footer class="footer">
     <div class="container footer__inner">
       <div>
-        <strong class="footer__brand">МАГНАТ · Мебельный салон · Пермь</strong>
-        <p>ул. Трамвайная, 33, пав. №8 (ТК «Парковый») · Парковый проспект, 23 (ТЦ «Парк Авеню», цоколь). Работаем ежедневно.</p>
+        <strong class="footer__brand">МАГНАТ · МЕБЕЛЬНЫЙ САЛОН · ПЕРМЬ</strong>
+        <p>ул. Трамвайная, 33, пав. №8 (ТК «Парковый») · Парковый проспект, 23 (ТЦ «Парк Авеню», цоколь). Ежедневно.</p>
       </div>
-      <div class="footer__right">
+      <div class="footer__links">
         <a href="https://vk.com/mebelmagnatperm" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
         <a href="tel:+79519321178" class="js-phone-main">+7 (951) 932-11-78</a>
-        <button type="button" class="admin-trigger" id="openAdminBtn">⚙ Управление ценами (ПИН)</button>
+        <button type="button" class="admin-btn mono" id="openAdminBtn">⚙ УПРАВЛЕНИЕ ЦЕНАМИ (ПИН)</button>
       </div>
     </div>
   </footer>
@@ -502,15 +466,15 @@
     <div class="modal__backdrop" id="adminBackdrop"></div>
     <div class="modal__card">
       <div class="modal__head">
-        <h3 id="adminModalTitle">Управление ценами и акцией</h3>
+        <h3 id="adminModalTitle">Управление ценами с телефона</h3>
         <button type="button" class="modal__close" id="closeAdminBtn" aria-label="Закрыть">×</button>
       </div>
 
       <div id="adminPinView" class="admin-pin-view">
-        <p>Меняйте цены, текст главной акции и телефоны прямо с телефона без Тильды и программиста. Демо-ПИН для проверки: <strong>1590</strong>.</p>
+        <p>Меняйте цены, текст акции и телефон прямо с телефона — без Тильды и программиста. Демо-ПИН: <strong>1590</strong>.</p>
         <div class="pin-row">
-          <input type="password" id="adminPinInput" inputmode="numeric" maxlength="4" placeholder="ПИН-код (1590)" />
-          <button type="button" class="btn btn--dark" id="adminUnlockBtn">Войти</button>
+          <input type="password" id="adminPinInput" inputmode="numeric" maxlength="4" placeholder="Введите 1590" />
+          <button type="button" class="btn btn--brass" id="adminUnlockBtn">Войти</button>
         </div>
       </div>
 
@@ -520,17 +484,17 @@
           <input type="text" id="admPhoneMain" />
         </div>
         <div class="admin-field">
-          <label for="admPromoTitle">Заголовок акции на главном экране</label>
+          <label for="admPromoTitle">Текст акции в шапке</label>
           <input type="text" id="admPromoTitle" />
         </div>
         <div class="admin-field">
-          <label for="admPromoPrice">Цена по акции (₽)</label>
+          <label for="admPromoPrice">Цена акции</label>
           <input type="text" id="admPromoPrice" />
         </div>
         <div class="admin-prices-list" id="adminPricesList"></div>
         <div class="admin-editor__actions">
-          <button type="button" class="btn btn--dark" id="adminSaveBtn">Сохранить на сайте</button>
-          <button type="button" class="btn btn--outline" id="adminResetBtn">Сбросить</button>
+          <button type="button" class="btn btn--brass" id="adminSaveBtn">Сохранить</button>
+          <button type="button" class="btn btn--ghost-light" id="adminResetBtn">Сбросить</button>
         </div>
       </div>
     </div>
@@ -539,6 +503,6 @@
   <!-- TOAST -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=1"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
